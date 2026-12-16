@@ -3,7 +3,7 @@
 $lenguajes =[
     "PHP",
     "JavaScript",
-    "Phyton",
+    "Python",
     "Java",
     "C",
     "Kotlin"
@@ -23,7 +23,6 @@ foreach ($lenguajes as $lenguaje) {
                 </div>
             </div>
         </div>
-</div>
 HTML;
 }
 
