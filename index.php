@@ -1,28 +1,36 @@
 <?php
 //Declaro un array con los 6 lenguajes
-$lenguajes =[
-    "PHP",
-    "JavaScript",
-    "Python",
-    "Java",
-    "C",
-    "Kotlin"
+$lenguajes = [
+    "PHP" => 1995,
+    "Java" => 1995,
+    "Python" => 1991,
+    "JavaScript" => 1995,
+    "C" => 1972,
+    "Kotlin" => 2011
 ];
 $numeroLenguajes = count($lenguajes);
 //$numeroLenguajes = sideof($lenguajes);
 
 $html_tarjetas_lenguajes = "";
 
-foreach ($lenguajes as $lenguaje) {
+$year_actual =(int) date("Y");
+
+foreach ($lenguajes as $lenguaje => $year) {
+    $diff = $year_actual - $year;
     $html_tarjetas_lenguajes.=<<<HTML
 <div class="col-4">
-            <div class="card">
-                <div class="card-body text-center">
-                    <div class="display-6 text-primary">&lt;/&gt;</div>
-                    <h3 class="card-title">$lenguaje</h3>
-                </div>
-            </div>
-</div>
+ <div class="card h-100">
+        <div class="card-body text-center">
+            <div class="display-6 text-primary">&lt;/&gt;</div>
+            <h3 class="card-title">$lenguaje</h3>
+            <p class="card-text text-secondary">Año de aparición</p>
+            <p class="fs-4 fw-bold">$year</p>
+            <p class="card-text text-secondary">
+                Hace $diff años
+            </p>
+        </div>
+    </div>
+    </div>
 
 HTML;
 }
