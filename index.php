@@ -25,8 +25,6 @@ foreach ($lenguajes as $lenguaje) {
         </div>
 </div>
 HTML;
-
-    HTML;
 }
 
 ?>
