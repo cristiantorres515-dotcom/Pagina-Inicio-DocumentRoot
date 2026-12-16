@@ -3,7 +3,7 @@
 $lenguajes =[
     "PHP",
     "JavaScript",
-    "Phyton",
+    "Python",
     "Java",
     "C",
     "Kotlin"
@@ -22,11 +22,9 @@ foreach ($lenguajes as $lenguaje) {
                     <h3 class="card-title">$lenguaje</h3>
                 </div>
             </div>
-        </div>
 </div>
-HTML;
 
-    HTML;
+HTML;
 }
 
 ?>
@@ -52,10 +50,9 @@ HTML;
     <p>Tenemos <?=$numeroLenguajes?> lenguajes en nuestro catálogo.</p>
 
     <hr>
-
     <div class="row g-3">
-
-<?=$html_tarjetas_lenguajes?>
+    <?=$html_tarjetas_lenguajes?>
+    </div>
     </div>
 </body>
 </html>
